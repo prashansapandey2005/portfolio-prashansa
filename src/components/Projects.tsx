@@ -1,0 +1,250 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Lock, Shield, Smartphone, Brain, ScanLine, Calculator, Code2, Bot, Sparkles } from "lucide-react";
+
+const GithubIcon = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+    <path d="M9 18c-4.51 2-5-2-7-2" />
+  </svg>
+);
+
+export function Projects() {
+  return (
+    <section id="projects" className="py-20 px-6 md:px-12">
+      <div className="max-w-6xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2 className="text-3xl md:text-5xl font-bold mb-12 flex items-center">
+            <span className="w-12 h-1 bg-neon-purple mr-6 rounded-full"></span>
+            Featured Projects
+          </h2>
+        </motion.div>
+
+        {/* Bento Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(280px,auto)]">
+          
+          {/* Project 1: MediBot AI - Spans 2 columns */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="glass-card p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between"
+          >
+            <div className="absolute top-0 right-0 w-64 h-64 bg-neon-purple/10 blur-[80px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
+            
+            <div>
+              <div className="flex justify-between items-start mb-6">
+                <div className="p-3 bg-white/5 rounded-xl border border-white/10 group-hover:border-neon-purple/30 transition-colors">
+                  <Bot className="w-8 h-8 text-neon-purple" />
+                </div>
+                <div className="flex flex-wrap gap-2 justify-end max-w-[70%]">
+                  <span className="px-3 py-1 text-xs font-medium bg-neon-purple/10 text-neon-purple rounded-full border border-neon-purple/20">Ollama</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-neon-purple/10 text-neon-purple rounded-full border border-neon-purple/20">Gemma 4B</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">RAG</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">Python</span>
+                </div>
+              </div>
+              
+              <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-neon-purple transition-colors">MediBot AI</h3>
+              <p className="text-gray-400 mb-4 leading-relaxed text-sm">
+                An offline, multilingual AI assistant enabling intelligent medical query handling across 140+ languages through scalable prototype workflows.
+              </p>
+              
+              <ul className="text-gray-400 text-sm space-y-2 mb-4 list-disc list-inside">
+                <li>Built an offline multilingual AI assistant utilizing Python and Retrieval-Augmented Generation (RAG) for intelligent query processing.</li>
+                <li>Integrated Gemma 4B via Ollama and optimized deployment on low-resource systems using modular, production-grade code.</li>
+              </ul>
+
+              <a 
+                href="https://github.com/prashansapandey2005/Medibot"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-neon-purple hover:bg-neon-purple/20 hover:border-neon-purple/30 hover:text-white transition-all w-fit mb-4"
+              >
+                <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+              </a>
+            </div>
+            
+            <div className="flex items-center gap-4 text-xs text-gray-500 mt-auto border-t border-white/5 pt-4">
+              <span className="flex items-center gap-1"><Sparkles className="w-3.5 h-3.5" /> Generative AI</span>
+              <span className="flex items-center gap-1"> Aug 2025</span>
+            </div>
+          </motion.div>
+
+          {/* Project 2: Flower Classifier - Spans 1 column */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
+          >
+            <div className="absolute bottom-0 right-0 w-40 h-40 bg-neon-blue/10 blur-[60px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
+            
+            <div>
+              <div className="flex justify-between items-start mb-6">
+                <div className="p-3 bg-white/5 rounded-xl border border-white/10 group-hover:border-neon-blue/30 transition-colors">
+                  <Brain className="w-8 h-8 text-neon-blue" />
+                </div>
+                <div className="flex gap-2">
+                  <span className="px-2 py-1 text-xs font-medium bg-neon-blue/10 text-neon-blue rounded-full border border-neon-blue/20">VGG16</span>
+                </div>
+              </div>
+              
+              <h3 className="text-xl font-bold mb-3 text-white group-hover:text-neon-blue transition-colors">Flower Classifier</h3>
+              <p className="text-gray-400 mb-4 text-sm leading-relaxed">
+                An advanced image classification system utilizing deep learning to identify various flower species with high accuracy.
+              </p>
+
+              <a 
+                href="https://github.com/prashansapandey2005/Flower-Detection-Image-Classifier"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-neon-blue hover:bg-neon-blue/20 hover:border-neon-blue/30 hover:text-white transition-all w-fit mb-4"
+              >
+                <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+              </a>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mt-auto border-t border-white/5 pt-4">
+              <span className="px-2.5 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">OpenCV</span>
+              <span className="px-2.5 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">Python</span>
+            </div>
+          </motion.div>
+
+          {/* Project 3: FlowCycle (Project Awaaz) - Spans 2 columns */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="glass-card p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between"
+          >
+            <div className="absolute top-0 right-0 w-64 h-64 bg-neon-blue/10 blur-[80px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
+            
+            <div>
+              <div className="flex justify-between items-start mb-6">
+                <div className="p-3 bg-white/5 rounded-xl border border-white/10">
+                  <Shield className="w-8 h-8 text-neon-blue" />
+                </div>
+                <div className="flex gap-2">
+                  <span className="px-3 py-1 text-xs font-medium bg-neon-blue/10 text-neon-blue rounded-full border border-neon-blue/20">Flutter</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">Dart</span>
+                </div>
+              </div>
+              
+              <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-neon-blue transition-colors">FlowCycle (Project Awaaz)</h3>
+              <p className="text-gray-400 mb-4 leading-relaxed text-sm">
+                A secure, privacy-first application featuring a period tracker decoy. Beneath the surface, it houses a highly secure, encrypted evidence vault for users needing discrete protection. Features complex state management and encrypted local storage.
+              </p>
+
+              <a 
+                href="https://github.com/prashansapandey2005/Flowcycle-Android-based-App-Project-Awaaz-"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-neon-blue hover:bg-neon-blue/20 hover:border-neon-blue/30 hover:text-white transition-all w-fit mb-4"
+              >
+                <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+              </a>
+            </div>
+            
+            <div className="flex items-center gap-4 text-xs text-gray-500 mt-auto border-t border-white/5 pt-4">
+              <span className="flex items-center gap-1"><Smartphone className="w-3.5 h-3.5" /> Mobile App</span>
+              <span className="flex items-center gap-1"><Lock className="w-3.5 h-3.5" /> Encrypted Vault</span>
+            </div>
+          </motion.div>
+
+          {/* Project 4: Dog Breed Classifier - Spans 1 column */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.4 }}
+            className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
+          >
+            <div className="absolute bottom-0 right-0 w-40 h-40 bg-pink-500/10 blur-[60px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
+            
+            <div>
+              <div className="flex justify-between items-start mb-6">
+                <div className="p-3 bg-white/5 rounded-xl border border-white/10 group-hover:border-pink-500/30 transition-colors">
+                  <ScanLine className="w-8 h-8 text-pink-400" />
+                </div>
+                <div className="flex flex-wrap gap-2 justify-end">
+                  <span className="px-2.5 py-1 text-xs font-medium bg-pink-500/10 text-pink-400 rounded-full border border-pink-500/20">CNN</span>
+                  <span className="px-2.5 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">AWS</span>
+                </div>
+              </div>
+              
+              <h3 className="text-xl font-bold mb-3 text-white group-hover:text-pink-400 transition-colors">Dog Breed Classifier</h3>
+              <p className="text-gray-400 mb-4 text-sm leading-relaxed">
+                A CNN-based image classifier achieving 87.5% accuracy using pre-trained VGG architectures and large-scale datasets from ImageNet.
+              </p>
+
+              <a 
+                href="https://github.com/prashansapandey2005/Pre-trained-Image-Classifier-To-Identify-Dog-Breeds"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-pink-400 hover:bg-pink-500/20 hover:border-pink-500/30 hover:text-white transition-all w-fit mb-4"
+              >
+                <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+              </a>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mt-auto border-t border-white/5 pt-4">
+              <span className="px-2.5 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">TensorFlow</span>
+              <span className="px-2.5 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">Oct 2024</span>
+            </div>
+          </motion.div>
+
+          {/* Project 5: BeautyBill - Spans 3 columns */}
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.5 }}
+            className="glass-card p-8 md:col-span-3 group relative overflow-hidden flex flex-col md:flex-row gap-8 items-center"
+          >
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-r from-neon-blue/5 to-neon-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 -z-10"></div>
+            
+            <div className="flex-shrink-0 p-6 bg-white/5 rounded-2xl border border-white/10 group-hover:border-white/20 transition-colors">
+              <Calculator className="w-12 h-12 text-gray-300 group-hover:text-white transition-colors" />
+            </div>
+            
+            <div className="flex-grow">
+              <h3 className="text-2xl font-bold mb-3 text-white">BeautyBill</h3>
+              <p className="text-gray-400 mb-4 max-w-3xl leading-relaxed text-sm">
+                A robust business management and billing system built entirely from scratch. Designed with strict adherence to Object-Oriented Programming (OOP) principles to ensure scalability, maintainability, and clean code architecture.
+              </p>
+              
+              <div className="flex flex-wrap gap-4 items-center justify-between mt-4">
+                <div className="flex gap-2">
+                  <span className="px-3 py-1 text-xs font-medium bg-white/10 text-white rounded-full border border-white/20 flex items-center gap-1"><Code2 className="w-3 h-3" /> C++</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">OOP</span>
+                  <span className="px-3 py-1 text-xs font-medium bg-white/5 text-gray-300 rounded-full border border-white/10">Data Structures</span>
+                </div>
+
+                <a 
+                  href="https://github.com/prashansapandey2005/BeautyBill"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-neon-blue hover:bg-neon-blue/20 hover:border-neon-blue/30 hover:text-white transition-all w-fit"
+                >
+                  <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+                </a>
+              </div>
+            </div>
+          </motion.div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
+
