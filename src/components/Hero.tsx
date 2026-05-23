@@ -8,8 +8,8 @@ export function Hero() {
     <section id="home" className="relative min-h-[90vh] flex flex-col justify-center px-6 md:px-12 pt-28 pb-12 overflow-hidden">
 
       {/* Background glowing orb */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-neon-blue/15 rounded-full blur-[120px] pointer-events-none -z-10" />
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-purple/10 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-neon-blue/20 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-purple/20 rounded-full blur-[120px] pointer-events-none -z-10" />
 
       <div className="max-w-6xl mx-auto w-full z-10 flex flex-col md:flex-row items-center justify-between gap-16">
         {/* Left Column: Text Content */}

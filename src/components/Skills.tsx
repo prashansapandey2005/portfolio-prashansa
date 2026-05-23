@@ -50,8 +50,8 @@ export function Skills() {
   return (
     <section id="skills" className="py-20 px-6 md:px-12 relative overflow-hidden">
       {/* Background Glows */}
-      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-neon-purple/5 rounded-full blur-[120px] pointer-events-none -z-10" />
-      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-neon-blue/5 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-neon-purple/15 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-neon-blue/15 rounded-full blur-[120px] pointer-events-none -z-10" />
 
       <div className="max-w-6xl mx-auto">
         <motion.div

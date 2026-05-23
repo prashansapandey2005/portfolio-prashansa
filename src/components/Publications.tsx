@@ -7,7 +7,7 @@ export function Publications() {
   return (
     <section id="publications" className="py-20 px-6 md:px-12 relative overflow-hidden">
       {/* Background Glows */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-neon-purple/5 rounded-full blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-neon-purple/15 rounded-full blur-[150px] pointer-events-none -z-10" />
 
       <div className="max-w-6xl mx-auto">
         <motion.div

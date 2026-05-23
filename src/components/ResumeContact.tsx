@@ -21,7 +21,7 @@ const LinkedinIcon = ({ className }: { className?: string }) => (
 export function ResumeContact() {
   return (
     <section id="contact" className="py-20 px-6 md:px-12 relative">
-      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-neon-blue/10 rounded-full blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-neon-blue/20 rounded-full blur-[150px] pointer-events-none -z-10" />
       
       <div className="max-w-4xl mx-auto text-center">
         <motion.div

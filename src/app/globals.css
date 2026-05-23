@@ -6,7 +6,7 @@ html {
 
 :root {
 
-  --background: #f8fafc; /* Crisp clean slate-50 background */
+  --background: #eef2f6; /* Sophisticated light cool-slate-blue background */
   --foreground: #0f172a; /* Slate 900 for high-contrast reading */
   --primary-neon: #2563eb; /* Royal blue */
   --secondary-neon: #8b5cf6; /* Indigo-purple */
@@ -24,22 +24,22 @@ body {
   background: var(--background);
   color: var(--foreground);
   background-image: 
-    radial-gradient(at 0% 0%, rgba(224, 231, 255, 0.6) 0px, transparent 50%),
-    radial-gradient(at 50% 0%, rgba(245, 243, 255, 0.6) 0px, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(252, 231, 243, 0.5) 0px, transparent 50%),
-    radial-gradient(at 50% 100%, rgba(224, 242, 254, 0.5) 0px, transparent 50%),
-    linear-gradient(rgba(15, 23, 42, 0.012) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(15, 23, 42, 0.012) 1px, transparent 1px);
+    radial-gradient(at 0% 0%, rgba(224, 231, 255, 0.8) 0px, transparent 60%),
+    radial-gradient(at 50% 0%, rgba(245, 243, 255, 0.8) 0px, transparent 60%),
+    radial-gradient(at 100% 0%, rgba(252, 231, 243, 0.7) 0px, transparent 60%),
+    radial-gradient(at 50% 100%, rgba(224, 242, 254, 0.7) 0px, transparent 60%),
+    linear-gradient(rgba(15, 23, 42, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.02) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
   background-attachment: fixed;
 }
 
 .glass {
-  @apply bg-white/50 backdrop-blur-xl border border-white/80 shadow-[0_8px_32px_rgba(31,38,135,0.03)];
+  @apply bg-white/80 backdrop-blur-xl border border-slate-300/40 shadow-[0_10px_35px_rgba(15,23,42,0.04)];
 }
 
 .glass-card {
-  @apply rounded-2xl bg-white/50 backdrop-blur-xl border border-white/80 shadow-[0_8px_32px_rgba(31,38,135,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(59,130,246,0.1)] hover:border-blue-500/30;
+  @apply rounded-2xl bg-white/80 backdrop-blur-xl border border-slate-300/40 shadow-[0_10px_35px_rgba(15,23,42,0.04)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(15,23,42,0.08)] hover:border-blue-500/45;
 }
 
 .text-gradient {

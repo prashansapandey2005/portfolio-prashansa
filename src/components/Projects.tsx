@@ -35,7 +35,7 @@ export function Projects() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="rounded-2xl bg-purple-50/40 backdrop-blur-xl border border-purple-100/60 shadow-[0_8px_32px_rgba(176,38,255,0.03)] p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(176,38,255,0.08)] hover:border-purple-300/40"
+            className="rounded-2xl bg-purple-100/45 backdrop-blur-xl border border-purple-200/60 shadow-[0_8px_32px_rgba(176,38,255,0.04)] p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(176,38,255,0.08)] hover:border-purple-400/40"
           >
             <div className="absolute top-0 right-0 w-64 h-64 bg-neon-purple/5 blur-[80px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
             
@@ -84,7 +84,7 @@ export function Projects() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="rounded-2xl bg-blue-50/40 backdrop-blur-xl border border-blue-100/60 shadow-[0_8px_32px_rgba(0,240,255,0.03)] p-8 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(59,130,246,0.08)] hover:border-blue-300/40"
+            className="rounded-2xl bg-blue-100/45 backdrop-blur-xl border border-blue-200/60 shadow-[0_8px_32px_rgba(59,130,246,0.04)] p-8 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(59,130,246,0.08)] hover:border-blue-400/40"
           >
             <div className="absolute bottom-0 right-0 w-40 h-40 bg-neon-blue/5 blur-[60px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
             
@@ -125,7 +125,7 @@ export function Projects() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="rounded-2xl bg-sky-50/40 backdrop-blur-xl border border-sky-100/60 shadow-[0_8px_32px_rgba(0,240,255,0.03)] p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(59,130,246,0.08)] hover:border-blue-300/40"
+            className="rounded-2xl bg-sky-100/45 backdrop-blur-xl border border-sky-200/60 shadow-[0_8px_32px_rgba(59,130,246,0.04)] p-8 md:col-span-2 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(59,130,246,0.08)] hover:border-sky-400/40"
           >
             <div className="absolute top-0 right-0 w-64 h-64 bg-neon-blue/5 blur-[80px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
             
@@ -167,7 +167,7 @@ export function Projects() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="rounded-2xl bg-pink-50/40 backdrop-blur-xl border border-pink-100/60 shadow-[0_8px_32px_rgba(236,72,153,0.03)] p-8 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(236,72,153,0.08)] hover:border-pink-300/40"
+            className="rounded-2xl bg-pink-100/45 backdrop-blur-xl border border-pink-200/60 shadow-[0_8px_32px_rgba(236,72,153,0.04)] p-8 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(236,72,153,0.08)] hover:border-pink-400/40"
           >
             <div className="absolute bottom-0 right-0 w-40 h-40 bg-pink-500/5 blur-[60px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
             
@@ -209,7 +209,7 @@ export function Projects() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.5 }}
-            className="rounded-2xl bg-slate-50/50 backdrop-blur-xl border border-slate-200/50 shadow-[0_8px_32px_rgba(31,38,135,0.03)] p-8 md:col-span-3 group relative overflow-hidden flex flex-col md:flex-row gap-8 items-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(59,130,246,0.08)] hover:border-slate-300/40"
+            className="rounded-2xl bg-slate-100/60 backdrop-blur-xl border border-slate-200/65 shadow-[0_8px_32px_rgba(15,23,42,0.03)] p-8 md:col-span-3 group relative overflow-hidden flex flex-col md:flex-row gap-8 items-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(15,23,42,0.08)] hover:border-slate-350/40"
           >
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-r from-neon-blue/5 to-neon-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 -z-10"></div>
             
