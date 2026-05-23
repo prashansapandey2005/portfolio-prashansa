@@ -6,10 +6,10 @@ html {
 
 :root {
 
-  --background: #050511; /* Deep navy/charcoal */
-  --foreground: #f3f4f6;
-  --primary-neon: #00f0ff; /* Electric blue */
-  --secondary-neon: #b026ff; /* Deep purple neon */
+  --background: #f8fafc; /* Crisp clean slate-50 background */
+  --foreground: #0f172a; /* Slate 900 for high-contrast reading */
+  --primary-neon: #2563eb; /* Royal blue */
+  --secondary-neon: #8b5cf6; /* Indigo-purple */
 }
 
 @theme inline {
@@ -24,20 +24,20 @@ body {
   background: var(--background);
   color: var(--foreground);
   background-image: 
-    radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 85% 30%, rgba(176, 38, 255, 0.08) 0%, transparent 50%),
-    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
+    linear-gradient(rgba(15, 23, 42, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.015) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
   background-attachment: fixed;
 }
 
 .glass {
-  @apply bg-white/[0.03] backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.3)];
+  @apply bg-white/70 backdrop-blur-xl border border-slate-200/50 shadow-[0_8px_30px_rgba(0,0,0,0.03)];
 }
 
 .glass-card {
-  @apply rounded-2xl bg-white/[0.03] backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(0,240,255,0.15)] hover:border-white/20;
+  @apply rounded-2xl bg-white/70 backdrop-blur-xl border border-slate-200/50 shadow-[0_8px_30px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(59,130,246,0.08)] hover:border-blue-500/20;
 }
 
 .text-gradient {

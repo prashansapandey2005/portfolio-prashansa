@@ -60,7 +60,7 @@ export function Skills() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-3xl md:text-5xl font-bold mb-12 flex items-center">
+          <h2 className="text-3xl md:text-5xl font-bold mb-12 flex items-center text-slate-900">
             <span className="w-12 h-1 bg-neon-blue mr-6 rounded-full"></span>
             Technical Expertise
           </h2>
@@ -75,9 +75,9 @@ export function Skills() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-blue/10 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-blue/5 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
             <div>
-              <h3 className="text-xl font-semibold mb-6 text-neon-blue flex items-center gap-2">
+              <h3 className="text-xl font-bold mb-6 text-blue-600 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-neon-blue"></span>
                 Core Languages
               </h3>
@@ -90,7 +90,7 @@ export function Skills() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     key={skill}
-                    className="px-4 py-2 rounded-full text-sm font-medium bg-white/5 border border-white/10 text-gray-300 hover:border-neon-blue/50 hover:text-white hover:shadow-[0_0_15px_rgba(0,240,255,0.2)] transition-all cursor-default"
+                    className="px-4 py-2 rounded-full text-sm font-semibold bg-slate-50 border border-slate-200/60 text-slate-700 hover:border-neon-blue/30 hover:bg-neon-blue/5 hover:text-blue-700 transition-all cursor-default"
                   >
                     {skill}
                   </motion.span>
@@ -107,9 +107,9 @@ export function Skills() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-purple/10 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-purple/5 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
             <div>
-              <h3 className="text-xl font-semibold mb-6 text-neon-purple flex items-center gap-2">
+              <h3 className="text-xl font-bold mb-6 text-neon-purple flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-neon-purple"></span>
                 DL Frameworks & Libraries
               </h3>
@@ -122,7 +122,7 @@ export function Skills() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     key={skill}
-                    className="px-4 py-2 rounded-full text-sm font-medium bg-white/5 border border-white/10 text-gray-300 hover:border-neon-purple/50 hover:text-white hover:shadow-[0_0_15px_rgba(176,38,255,0.2)] transition-all cursor-default"
+                    className="px-4 py-2 rounded-full text-sm font-semibold bg-slate-50 border border-slate-200/60 text-slate-700 hover:border-neon-purple/30 hover:bg-neon-purple/5 hover:text-purple-700 transition-all cursor-default"
                   >
                     {skill}
                   </motion.span>
@@ -139,9 +139,9 @@ export function Skills() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-pink-500/10 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-pink-500/5 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
             <div>
-              <h3 className="text-xl font-semibold mb-6 text-pink-400 flex items-center gap-2">
+              <h3 className="text-xl font-bold mb-6 text-pink-600 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-pink-500"></span>
                 AI/ML Techniques
               </h3>
@@ -154,7 +154,7 @@ export function Skills() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     key={skill}
-                    className="px-4 py-2 rounded-full text-sm font-medium bg-white/5 border border-white/10 text-gray-300 hover:border-pink-500/50 hover:text-white hover:shadow-[0_0_15px_rgba(236,72,153,0.2)] transition-all cursor-default"
+                    className="px-4 py-2 rounded-full text-sm font-semibold bg-slate-50 border border-slate-200/60 text-slate-700 hover:border-pink-500/30 hover:bg-pink-500/5 hover:text-pink-700 transition-all cursor-default"
                   >
                     {skill}
                   </motion.span>
@@ -171,9 +171,9 @@ export function Skills() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="glass-card p-8 group relative overflow-hidden flex flex-col justify-between"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-blue/10 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-neon-blue/5 blur-[50px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-125"></div>
             <div>
-              <h3 className="text-xl font-semibold mb-6 text-neon-blue flex items-center gap-2">
+              <h3 className="text-xl font-bold mb-6 text-blue-600 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-neon-blue"></span>
                 Tools & Platforms
               </h3>
@@ -186,7 +186,7 @@ export function Skills() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     key={skill}
-                    className="px-4 py-2 rounded-full text-sm font-medium bg-white/5 border border-white/10 text-gray-300 hover:border-neon-blue/50 hover:text-white hover:shadow-[0_0_15px_rgba(0,240,255,0.2)] transition-all cursor-default"
+                    className="px-4 py-2 rounded-full text-sm font-semibold bg-slate-50 border border-slate-200/60 text-slate-700 hover:border-neon-blue/30 hover:bg-neon-blue/5 hover:text-blue-700 transition-all cursor-default"
                   >
                     {skill}
                   </motion.span>

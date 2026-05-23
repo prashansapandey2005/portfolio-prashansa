@@ -23,12 +23,12 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2, duration: 0.8 }}
-            className="text-neon-blue font-medium tracking-wider uppercase text-sm mb-4"
+            className="text-neon-blue font-semibold tracking-wider uppercase text-sm mb-4"
           >
             AI/ML Engineer
           </motion.h2>
           
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-white">
+          <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-slate-900">
             Hi, I&apos;m <span className="text-gradient">Prashansa Pandey</span>
           </h1>
           
@@ -36,32 +36,32 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-2xl md:text-4xl font-semibold mb-6 text-gray-300"
+            className="text-2xl md:text-4xl font-semibold mb-6 text-slate-700"
           >
             Building advanced <span className="text-neon-purple font-bold">AI models</span> that solve real-world challenges.
           </motion.h3>
-
+ 
           <motion.p 
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
-            className="text-lg md:text-xl text-gray-400 mb-10 max-w-xl leading-relaxed"
+            className="text-lg md:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed"
           >
             I am a 3rd-year BTech CSE student, AI/ML Engineer, and the Lead of Google Developer Groups (GDG) On Campus.
           </motion.p>
-
+ 
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.8, duration: 0.8 }}
             className="flex flex-wrap gap-6"
           >
-            <a href="#projects" className="group relative inline-flex items-center justify-center px-8 py-3 font-medium text-white transition-all duration-300 bg-neon-blue/10 border border-neon-blue/50 rounded-full hover:bg-neon-blue/20 hover:shadow-[0_0_20px_rgba(0,240,255,0.4)]">
+            <a href="#projects" className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-full hover:bg-neon-blue/90 hover:shadow-[0_4px_20px_rgba(59,130,246,0.35)]">
               <span className="mr-2">View Projects</span>
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
             
-            <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-3 font-medium text-white transition-all duration-300 bg-white/5 border border-white/10 rounded-full hover:bg-white/10 hover:border-white/20">
+            <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-full hover:bg-slate-200/80 hover:border-slate-300">
               <span className="mr-2">Request Resume</span>
               <FileText className="w-5 h-5" />
             </a>

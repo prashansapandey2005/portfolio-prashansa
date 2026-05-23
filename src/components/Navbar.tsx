@@ -38,7 +38,7 @@ export function Navbar() {
         transition={{ duration: 0.5 }}
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 px-6 md:px-12 py-4 ${
           scrolled 
-            ? "bg-background/80 backdrop-blur-md border-b border-white/5 py-3 shadow-[0_4px_30px_rgba(0,0,0,0.2)]" 
+            ? "bg-white/80 backdrop-blur-md border-b border-slate-200/50 py-3 shadow-[0_4px_20px_rgba(0,0,0,0.03)]" 
             : "bg-transparent py-5"
         }`}
       >
@@ -54,7 +54,7 @@ export function Navbar() {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-sm font-semibold text-gray-400 hover:text-neon-blue transition-colors relative group py-2"
+                className="text-sm font-semibold text-slate-600 hover:text-neon-blue transition-colors relative group py-2"
               >
                 {item.name}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-neon-blue transition-all duration-300 group-hover:w-full"></span>
@@ -63,7 +63,7 @@ export function Navbar() {
             
             <a 
               href="mailto:prashansa.pandey26@gmail.com" 
-              className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-4 py-2 bg-neon-blue/10 border border-neon-blue/40 text-neon-blue rounded-full hover:bg-neon-blue/20 hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all"
+              className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-4 py-2 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 hover:shadow-[0_4px_12px_rgba(59,130,246,0.3)] transition-all"
             >
               Hire Me <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
@@ -72,7 +72,7 @@ export function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-gray-300 hover:text-white transition-colors"
+            className="md:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
             aria-label="Toggle navigation"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -88,7 +88,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="fixed top-[60px] left-0 w-full h-[calc(100vh-60px)] bg-background/95 backdrop-blur-xl z-40 md:hidden flex flex-col items-center justify-center gap-8 border-t border-white/5"
+            className="fixed top-[60px] left-0 w-full h-[calc(100vh-60px)] bg-white/95 backdrop-blur-xl z-40 md:hidden flex flex-col items-center justify-center gap-8 border-t border-slate-200/50"
           >
             {navItems.map((item) => (
               <motion.a
@@ -99,7 +99,7 @@ export function Navbar() {
                 key={item.name}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className="text-2xl font-bold text-gray-300 hover:text-neon-blue transition-colors"
+                className="text-2xl font-bold text-slate-800 hover:text-neon-blue transition-colors"
               >
                 {item.name}
               </motion.a>
@@ -108,7 +108,7 @@ export function Navbar() {
             <a 
               href="mailto:prashansa.pandey26@gmail.com" 
               onClick={() => setIsOpen(false)}
-              className="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider px-6 py-3 bg-neon-blue/10 border border-neon-blue/40 text-neon-blue rounded-full hover:bg-neon-blue/20 transition-all mt-4"
+              className="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider px-6 py-3 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 transition-all mt-4"
             >
               Hire Me <ArrowUpRight className="w-4 h-4" />
             </a>

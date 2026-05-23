@@ -30,12 +30,12 @@ export function ResumeContact() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">Let&apos;s Connect</h2>
-          <p className="text-gray-400 mb-12 max-w-2xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-bold mb-6 text-slate-900">Let&apos;s Connect</h2>
+          <p className="text-slate-600 mb-12 max-w-2xl mx-auto">
             I&apos;m currently open to new opportunities, collaborations, and conversations about AI, ML, and software development.
           </p>
         </motion.div>
-
+ 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           {/* Resume Card */}
           <motion.div 
@@ -45,75 +45,75 @@ export function ResumeContact() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="glass-card p-8 flex flex-col items-center justify-center text-center"
           >
-            <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center mb-6 border border-white/10">
+            <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-6 border border-slate-200/50">
               <Lock className="w-8 h-8 text-neon-blue" />
             </div>
-            <h3 className="text-xl font-bold mb-2">Professional Resume</h3>
-            <p className="text-sm text-gray-400 mb-8">
+            <h3 className="text-xl font-bold mb-2 text-slate-900">Professional Resume</h3>
+            <p className="text-sm text-slate-500 mb-8">
               My detailed resume containing academic records, project specifics, and professional experience is available upon request.
             </p>
             <button 
               onClick={() => window.open('mailto:prashansa.pandey26@gmail.com?subject=Requesting%20Resume%20Access', '_blank')}
-              className="group relative w-full inline-flex items-center justify-center px-6 py-3 font-medium text-white transition-all duration-300 bg-neon-blue/10 border border-neon-blue/30 rounded-xl hover:bg-neon-blue/20 hover:border-neon-blue/50 hover:shadow-[0_0_20px_rgba(0,240,255,0.2)]"
+              className="group relative w-full inline-flex items-center justify-center px-6 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-xl hover:bg-neon-blue/90 hover:shadow-[0_4px_15px_rgba(59,130,246,0.35)]"
             >
               <Lock className="w-4 h-4 mr-2" />
               <span className="text-sm">Request Access via Google Drive</span>
             </button>
           </motion.div>
-
+ 
           {/* Contact Links */}
           <motion.div 
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="glass p-8 rounded-2xl flex flex-col justify-center gap-4"
+            className="glass-card p-8 rounded-2xl flex flex-col justify-center gap-4 border border-slate-200/60 shadow-[0_8px_30px_rgba(0,0,0,0.02)]"
           >
             <a 
               href="https://github.com/prashansapandey2005" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all group"
+              className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-slate-100 hover:border-slate-300 transition-all group"
             >
               <div className="flex items-center gap-4">
-                <GithubIcon className="w-6 h-6 text-gray-300 group-hover:text-white transition-colors" />
-                <span className="font-medium text-gray-300 group-hover:text-white">GitHub</span>
+                <GithubIcon className="w-6 h-6 text-slate-600 group-hover:text-slate-900 transition-colors" />
+                <span className="font-semibold text-slate-600 group-hover:text-slate-900">GitHub</span>
               </div>
-              <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-white transition-colors" />
+              <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-slate-900 transition-colors" />
             </a>
-
+ 
             <a 
               href="https://www.linkedin.com/in/prashansa-pandey" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-[#0A66C2]/20 hover:border-[#0A66C2]/50 transition-all group"
+              className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-[#0A66C2]/10 hover:border-[#0A66C2]/30 transition-all group"
             >
               <div className="flex items-center gap-4">
-                <LinkedinIcon className="w-6 h-6 text-gray-300 group-hover:text-[#0A66C2] transition-colors" />
-                <span className="font-medium text-gray-300 group-hover:text-white">LinkedIn</span>
+                <LinkedinIcon className="w-6 h-6 text-slate-600 group-hover:text-[#0A66C2] transition-colors" />
+                <span className="font-semibold text-slate-600 group-hover:text-[#0A66C2]">LinkedIn</span>
               </div>
-              <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-[#0A66C2] transition-colors" />
+              <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-[#0A66C2] transition-colors" />
             </a>
-
+ 
             <a 
               href="mailto:prashansa.pandey26@gmail.com" 
-              className="flex items-center justify-between p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-neon-purple/20 hover:border-neon-purple/50 transition-all group"
+              className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-purple-50 hover:border-purple-200 transition-all group"
             >
               <div className="flex items-center gap-4">
-                <Mail className="w-6 h-6 text-gray-300 group-hover:text-neon-purple" />
-                <span className="font-medium text-gray-300 group-hover:text-white">Email</span>
+                <Mail className="w-6 h-6 text-slate-600 group-hover:text-purple-600" />
+                <span className="font-semibold text-slate-600 group-hover:text-purple-600">Email</span>
               </div>
-              <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-neon-purple transition-colors" />
+              <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-purple-600 transition-colors" />
             </a>
           </motion.div>
         </div>
-
+ 
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.6 }}
-          className="text-center text-sm text-gray-500 pt-8 border-t border-white/10"
+          className="text-center text-sm text-slate-400 pt-8 border-t border-slate-100"
         >
           <p>© {new Date().getFullYear()} Prashansa Pandey. All rights reserved.</p>
         </motion.div>
