@@ -54,7 +54,7 @@ export function ResumeContact() {
             </div>
             <h3 className="text-xl font-bold mb-2 text-slate-900">Professional Resume</h3>
             <p className="text-sm text-slate-500 mb-8">
-              Preview my latest resume (view-only, phone number hidden for privacy). Recruiters can request the full PDF copy via email.
+              Preview my latest resume covering my IIT Bombay research internship, AI/ML projects, publications, and academic background.
             </p>
             <button
               type="button"
