@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import { openEmailModal } from "./EmailModal";
 
 const navItems = [
   { name: "Home", href: "#home" },
@@ -63,12 +64,13 @@ export function Navbar() {
               </a>
             ))}
             
-            <a 
-              href="mailto:prashansa.pandey26@gmail.com" 
-              className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-4 py-2 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 hover:shadow-[0_4px_12px_rgba(59,130,246,0.3)] transition-all"
+            <button
+              type="button"
+              onClick={() => openEmailModal({ title: "Hire / Collaborate", subject: "Hiring / Collaboration Opportunity" })}
+              className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-4 py-2 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 hover:shadow-[0_4px_12px_rgba(59,130,246,0.3)] transition-all cursor-pointer"
             >
               Hire Me <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
+            </button>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -107,13 +109,16 @@ export function Navbar() {
               </motion.a>
             ))}
 
-            <a 
-              href="mailto:prashansa.pandey26@gmail.com" 
-              onClick={() => setIsOpen(false)}
-              className="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider px-6 py-3 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 transition-all mt-4"
+            <button
+              type="button"
+              onClick={() => {
+                setIsOpen(false);
+                openEmailModal({ title: "Hire / Collaborate", subject: "Hiring / Collaboration Opportunity" });
+              }}
+              className="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider px-6 py-3 bg-neon-blue text-white rounded-full hover:bg-neon-blue/90 transition-all mt-4 cursor-pointer"
             >
               Hire Me <ArrowUpRight className="w-4 h-4" />
-            </a>
+            </button>
           </motion.div>
         )}
       </AnimatePresence>

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Mail, ZoomIn, ZoomOut, RotateCcw } from "lucide-react";
+import { openEmailModal } from "./EmailModal";
 
 interface ResumeModalProps {
   isOpen: boolean;
@@ -209,13 +210,14 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   )}
                 </div>
 
-                <a
-                  href="mailto:prashansa.pandey26@gmail.com?subject=Requesting%20Resume%20PDF"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-neon-blue/10 border border-neon-blue/25 text-neon-blue text-xs font-semibold hover:bg-neon-blue/15 transition-colors"
+                <button
+                  type="button"
+                  onClick={() => openEmailModal({ title: "Request Resume PDF", subject: "Requesting Resume PDF" })}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-neon-blue/10 border border-neon-blue/25 text-neon-blue text-xs font-semibold hover:bg-neon-blue/15 transition-colors cursor-pointer"
                 >
                   <Mail className="w-3.5 h-3.5" />
                   <span>Request PDF</span>
-                </a>
+                </button>
 
                 <button
                   type="button"
@@ -250,25 +252,43 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 />
 
                 {/* Interactive Clickable Link Hotspots */}
-                {RESUME_LINKS.map((link) => (
-                  <a
-                    key={link.label}
-                    href={link.href}
-                    target={link.external ? "_blank" : undefined}
-                    rel={link.external ? "noopener noreferrer" : undefined}
-                    aria-label={link.label}
-                    title={link.label}
-                    onContextMenu={(e) => e.preventDefault()}
-                    draggable={false}
-                    className="absolute z-20 rounded-sm hover:bg-blue-500/15 hover:ring-1 hover:ring-blue-500/35 transition-colors cursor-pointer"
-                    style={{
-                      left: link.left,
-                      top: link.top,
-                      width: link.width,
-                      height: link.height,
-                    }}
-                  />
-                ))}
+                {RESUME_LINKS.map((link) =>
+                  link.href.startsWith("mailto:") ? (
+                    <button
+                      key={link.label}
+                      type="button"
+                      onClick={() => openEmailModal({ title: "Get in Touch", subject: "Hello Prashansa!" })}
+                      aria-label={link.label}
+                      title={link.label}
+                      onContextMenu={(e) => e.preventDefault()}
+                      className="absolute z-20 rounded-sm hover:bg-blue-500/15 hover:ring-1 hover:ring-blue-500/35 transition-colors cursor-pointer"
+                      style={{
+                        left: link.left,
+                        top: link.top,
+                        width: link.width,
+                        height: link.height,
+                      }}
+                    />
+                  ) : (
+                    <a
+                      key={link.label}
+                      href={link.href}
+                      target={link.external ? "_blank" : undefined}
+                      rel={link.external ? "noopener noreferrer" : undefined}
+                      aria-label={link.label}
+                      title={link.label}
+                      onContextMenu={(e) => e.preventDefault()}
+                      draggable={false}
+                      className="absolute z-20 rounded-sm hover:bg-blue-500/15 hover:ring-1 hover:ring-blue-500/35 transition-colors cursor-pointer"
+                      style={{
+                        left: link.left,
+                        top: link.top,
+                        width: link.width,
+                        height: link.height,
+                      }}
+                    />
+                  )
+                )}
               </div>
             </div>
           </motion.div>

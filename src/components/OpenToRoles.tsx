@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Compass, BrainCircuit, Layers, ArrowRight } from "lucide-react";
+import { openEmailModal } from "./EmailModal";
 
 const aiRoles = [
   "AI / ML Engineer",
@@ -56,13 +57,14 @@ export function OpenToRoles() {
               </p>
             </div>
 
-            <a
-              href="mailto:prashansa.pandey26@gmail.com?subject=Role%20Opportunity%20-%20Prashansa%20Pandey"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-neon-blue text-white font-semibold text-sm hover:bg-neon-blue/90 hover:shadow-[0_4px_18px_rgba(37,99,235,0.35)] transition-all shrink-0 w-fit group"
+            <button
+              type="button"
+              onClick={() => openEmailModal({ title: "Discuss a Role", subject: "Role Opportunity - Prashansa Pandey" })}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-neon-blue text-white font-semibold text-sm hover:bg-neon-blue/90 hover:shadow-[0_4px_18px_rgba(37,99,235,0.35)] transition-all shrink-0 w-fit group cursor-pointer"
             >
               <span>Let&apos;s Talk Roles</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </a>
+            </button>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

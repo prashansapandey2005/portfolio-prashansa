@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { FileText, Eye, Mail, ExternalLink, GraduationCap } from "lucide-react";
 import { ResumeModal } from "./ResumeModal";
+import { openEmailModal } from "./EmailModal";
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -64,12 +65,13 @@ export function ResumeContact() {
               <Eye className="w-4 h-4" />
               <span>View Resume</span>
             </button>
-            <a
-              href="mailto:prashansa.pandey26@gmail.com?subject=Requesting%20Resume%20PDF"
-              className="mt-4 text-xs font-semibold text-slate-500 hover:text-neon-blue transition-colors underline underline-offset-4"
+            <button
+              type="button"
+              onClick={() => openEmailModal({ title: "Request Resume PDF", subject: "Requesting Resume PDF" })}
+              className="mt-4 text-xs font-semibold text-slate-500 hover:text-neon-blue transition-colors underline underline-offset-4 cursor-pointer"
             >
               Recruiter? Request PDF via Email
-            </a>
+            </button>
           </motion.div>
  
           {/* Contact Links */}
@@ -119,16 +121,17 @@ export function ResumeContact() {
               <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-neon-blue transition-colors" />
             </a>
  
-            <a 
-              href="mailto:prashansa.pandey26@gmail.com" 
-              className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-purple-50 hover:border-purple-200 transition-all group"
+            <button
+              type="button"
+              onClick={() => openEmailModal({ title: "Email Prashansa", subject: "Hello Prashansa!" })}
+              className="w-full flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-purple-50 hover:border-purple-200 transition-all group cursor-pointer text-left"
             >
               <div className="flex items-center gap-4">
                 <Mail className="w-6 h-6 text-slate-600 group-hover:text-purple-600" />
                 <span className="font-semibold text-slate-600 group-hover:text-purple-600">Email</span>
               </div>
               <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-purple-600 transition-colors" />
-            </a>
+            </button>
           </motion.div>
         </div>
  
