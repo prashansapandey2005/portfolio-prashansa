@@ -1,7 +1,9 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { FileText, Download, Mail, ExternalLink, GraduationCap } from "lucide-react";
+import { FileText, Eye, Mail, ExternalLink, GraduationCap } from "lucide-react";
+import { ResumeModal } from "./ResumeModal";
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -19,6 +21,8 @@ const LinkedinIcon = ({ className }: { className?: string }) => (
 );
 
 export function ResumeContact() {
+  const [resumeOpen, setResumeOpen] = useState(false);
+
   return (
     <section id="contact" className="py-20 px-6 md:px-12 relative">
       <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-neon-blue/20 rounded-full blur-[150px] pointer-events-none -z-10" />
@@ -50,27 +54,22 @@ export function ResumeContact() {
             </div>
             <h3 className="text-xl font-bold mb-2 text-slate-900">Professional Resume</h3>
             <p className="text-sm text-slate-500 mb-8">
-              View or download my latest resume covering my IIT Bombay research internship, AI/ML projects, publications, and academic background.
+              Preview my latest resume (view-only, phone number hidden for privacy). Recruiters can request the full PDF copy via email.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 w-full">
-              <a
-                href="/Prashansa_Pandey_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-xl hover:bg-neon-blue/90 hover:shadow-[0_4px_15px_rgba(59,130,246,0.35)] text-sm"
-              >
-                <ExternalLink className="w-4 h-4" />
-                <span>View Resume</span>
-              </a>
-              <a
-                href="/Prashansa_Pandey_Resume.pdf"
-                download="Prashansa_Pandey_Resume.pdf"
-                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-xl hover:bg-slate-200/80 hover:border-slate-300 text-sm"
-              >
-                <Download className="w-4 h-4" />
-                <span>Download PDF</span>
-              </a>
-            </div>
+            <button
+              type="button"
+              onClick={() => setResumeOpen(true)}
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-xl hover:bg-neon-blue/90 hover:shadow-[0_4px_15px_rgba(59,130,246,0.35)] text-sm cursor-pointer"
+            >
+              <Eye className="w-4 h-4" />
+              <span>View Resume</span>
+            </button>
+            <a
+              href="mailto:prashansa.pandey26@gmail.com?subject=Requesting%20Resume%20PDF"
+              className="mt-4 text-xs font-semibold text-slate-500 hover:text-neon-blue transition-colors underline underline-offset-4"
+            >
+              Recruiter? Request PDF via Email
+            </a>
           </motion.div>
  
           {/* Contact Links */}
@@ -143,6 +142,8 @@ export function ResumeContact() {
           <p>© {new Date().getFullYear()} Prashansa Pandey. All rights reserved.</p>
         </motion.div>
       </div>
+
+      <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
     </section>
   );
 }

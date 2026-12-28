@@ -1,9 +1,13 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, FileText } from "lucide-react";
+import { ResumeModal } from "./ResumeModal";
 
 export function Hero() {
+  const [resumeOpen, setResumeOpen] = useState(false);
+
   return (
     <section id="home" className="relative min-h-[90vh] flex flex-col justify-center px-6 md:px-12 pt-28 pb-12 overflow-hidden">
 
@@ -61,15 +65,14 @@ export function Hero() {
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
             
-            <a
-              href="/Prashansa_Pandey_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-full hover:bg-slate-200/80 hover:border-slate-300"
+            <button
+              type="button"
+              onClick={() => setResumeOpen(true)}
+              className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-full hover:bg-slate-200/80 hover:border-slate-300 cursor-pointer"
             >
               <span className="mr-2">View Resume</span>
               <FileText className="w-5 h-5" />
-            </a>
+            </button>
           </motion.div>
         </motion.div>
 
@@ -96,6 +99,8 @@ export function Hero() {
           </div>
         </motion.div>
       </div>
+
+      <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
     </section>
   );
 }

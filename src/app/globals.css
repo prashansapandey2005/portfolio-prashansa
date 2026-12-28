@@ -45,3 +45,9 @@ body {
 .text-gradient {
   @apply bg-clip-text text-transparent bg-gradient-to-r from-neon-blue to-neon-purple;
 }
+
+@media print {
+  .resume-no-print {
+    display: none !important;
+  }
+}
