@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BookOpen, ExternalLink, Award, FileText, ChevronRight } from "lucide-react";
+import { BookOpen, ExternalLink, ChevronRight, GraduationCap } from "lucide-react";
 
 export function Publications() {
   return (
@@ -89,7 +89,7 @@ export function Publications() {
                 </div>
               </div>
  
-              {/* Action Button */}
+              {/* Action Buttons */}
               <div className="flex flex-wrap gap-4 items-center mt-auto">
                 <a 
                   href="https://link.springer.com/chapter/10.1007/978-3-032-18782-6_7"
@@ -99,6 +99,17 @@ export function Publications() {
                 >
                   <span>Read Chapter on Springer Nature</span>
                   <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </a>
+
+                <a 
+                  href="https://scholar.google.com/citations?hl=en&user=mF1hynQAAAAJ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3 font-semibold text-slate-800 bg-white/80 border border-slate-200 rounded-xl hover:bg-blue-50 hover:border-blue-300 hover:text-neon-blue transition-all text-sm group"
+                >
+                  <GraduationCap className="w-4 h-4 text-neon-blue" />
+                  <span>Google Scholar Profile</span>
+                  <ExternalLink className="w-3.5 h-3.5 opacity-70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </a>
               </div>
             </div>

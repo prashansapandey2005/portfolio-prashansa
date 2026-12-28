@@ -3,33 +3,36 @@
 import { motion, Variants } from "framer-motion";
 
 const skills = {
-  languages: ["Python", "C/C++", "Dart"],
+  languages: ["Python", "C++", "C", "Dart"],
   dlFrameworks: [
     "PyTorch",
     "TensorFlow/Keras",
-    "Torchvision",
+    "Hugging Face",
+    "Streamlit",
     "Scikit-learn",
     "NumPy",
     "Pandas",
-    "Matplotlib",
     "OpenCV",
   ],
   aiMlTechniques: [
+    "Retrieval-Augmented Generation (RAG)",
+    "Large Language Models (LLMs)",
+    "Ollama & Gemma 4B",
+    "Prompt Engineering",
     "Deep Learning",
     "Computer Vision",
-    "Convolutional Neural Networks (CNN)",
-    "Retrieval Augmented Generation (RAG)",
-    "Large Language Models (LLMs)",
-    "Multimodal Systems",
-    "Transfer Learning",
+    "Qdrant",
+    "ChromaDB",
+    "FAISS",
   ],
   toolsPlatforms: [
-    "Git",
+    "Groq API",
+    "Git & GitHub",
+    "VS Code",
+    "Cursor",
     "Jupyter Notebook",
     "Google Colab",
-    "VS Code",
     "AWS",
-    "MS Excel",
   ],
 };
 

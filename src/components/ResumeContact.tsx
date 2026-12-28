@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Lock, Mail, ExternalLink } from "lucide-react";
+import { FileText, Download, Mail, ExternalLink, GraduationCap } from "lucide-react";
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -32,7 +32,7 @@ export function ResumeContact() {
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-slate-900">Let&apos;s Connect</h2>
           <p className="text-slate-600 mb-12 max-w-2xl mx-auto">
-            I&apos;m currently open to new opportunities, collaborations, and conversations about AI, ML, and software development.
+            I&apos;m open to AI/ML, Research, and Product Management opportunities, collaborations, and conversations about building impactful AI systems.
           </p>
         </motion.div>
  
@@ -45,20 +45,32 @@ export function ResumeContact() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="glass-card p-8 flex flex-col items-center justify-center text-center"
           >
-            <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-6 border border-slate-200/50">
-              <Lock className="w-8 h-8 text-neon-blue" />
+            <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 border border-blue-200/60">
+              <FileText className="w-8 h-8 text-neon-blue" />
             </div>
             <h3 className="text-xl font-bold mb-2 text-slate-900">Professional Resume</h3>
             <p className="text-sm text-slate-500 mb-8">
-              My detailed resume containing academic records, project specifics, and professional experience is available upon request.
+              View or download my latest resume covering my IIT Bombay research internship, AI/ML projects, publications, and academic background.
             </p>
-            <button 
-              onClick={() => window.open('mailto:prashansa.pandey26@gmail.com?subject=Requesting%20Resume%20Access', '_blank')}
-              className="group relative w-full inline-flex items-center justify-center px-6 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-xl hover:bg-neon-blue/90 hover:shadow-[0_4px_15px_rgba(59,130,246,0.35)]"
-            >
-              <Lock className="w-4 h-4 mr-2" />
-              <span className="text-sm">Request Access via Google Drive</span>
-            </button>
+            <div className="flex flex-col sm:flex-row gap-3 w-full">
+              <a
+                href="/Prashansa_Pandey_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 font-semibold text-white transition-all duration-300 bg-neon-blue border border-neon-blue rounded-xl hover:bg-neon-blue/90 hover:shadow-[0_4px_15px_rgba(59,130,246,0.35)] text-sm"
+              >
+                <ExternalLink className="w-4 h-4" />
+                <span>View Resume</span>
+              </a>
+              <a
+                href="/Prashansa_Pandey_Resume.pdf"
+                download="Prashansa_Pandey_Resume.pdf"
+                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-xl hover:bg-slate-200/80 hover:border-slate-300 text-sm"
+              >
+                <Download className="w-4 h-4" />
+                <span>Download PDF</span>
+              </a>
+            </div>
           </motion.div>
  
           {/* Contact Links */}
@@ -67,7 +79,7 @@ export function ResumeContact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="glass-card p-8 rounded-2xl flex flex-col justify-center gap-4 border border-slate-200/60 shadow-[0_8px_30px_rgba(0,0,0,0.02)]"
+            className="glass-card p-8 rounded-2xl flex flex-col justify-center gap-3.5 border border-slate-200/60 shadow-[0_8px_30px_rgba(0,0,0,0.02)]"
           >
             <a 
               href="https://github.com/prashansapandey2005" 
@@ -93,6 +105,19 @@ export function ResumeContact() {
                 <span className="font-semibold text-slate-600 group-hover:text-[#0A66C2]">LinkedIn</span>
               </div>
               <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-[#0A66C2] transition-colors" />
+            </a>
+
+            <a 
+              href="https://scholar.google.com/citations?hl=en&user=mF1hynQAAAAJ" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-200/50 hover:bg-blue-50 hover:border-blue-200 transition-all group"
+            >
+              <div className="flex items-center gap-4">
+                <GraduationCap className="w-6 h-6 text-slate-600 group-hover:text-neon-blue transition-colors" />
+                <span className="font-semibold text-slate-600 group-hover:text-neon-blue">Google Scholar</span>
+              </div>
+              <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-neon-blue transition-colors" />
             </a>
  
             <a 

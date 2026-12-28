@@ -47,7 +47,7 @@ export function Hero() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="text-lg md:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed"
           >
-            I am a 3rd-year BTech CSE student, AI/ML Engineer, and the Lead of Google Developer Groups (GDG) On Campus.
+            I am a final-year BTech CSE student, AI/ML Research Intern at IIT Bombay, and Lead of Google Developer Groups (GDG) On Campus.
           </motion.p>
  
           <motion.div 
@@ -61,8 +61,13 @@ export function Hero() {
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
             
-            <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-full hover:bg-slate-200/80 hover:border-slate-300">
-              <span className="mr-2">Request Resume</span>
+            <a
+              href="/Prashansa_Pandey_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex items-center justify-center px-8 py-3 font-semibold text-slate-800 transition-all duration-300 bg-slate-100 border border-slate-200 rounded-full hover:bg-slate-200/80 hover:border-slate-300"
+            >
+              <span className="mr-2">View Resume</span>
               <FileText className="w-5 h-5" />
             </a>
           </motion.div>

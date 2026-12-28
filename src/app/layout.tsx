@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Prashansa Pandey | Portfolio",
-  description: "Portfolio of Prashansa Pandey, AI/ML Engineer and Mobile App Developer.",
+  title: "Prashansa Pandey | AI/ML Engineer",
+  description: "Portfolio of Prashansa Pandey, final-year BTech CSE student and AI/ML Research Intern at IIT Bombay.",
 };
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`dark ${inter.variable} h-full antialiased`}>
+    <html lang="en" className={`${inter.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans">
         <Navbar />
         {children}

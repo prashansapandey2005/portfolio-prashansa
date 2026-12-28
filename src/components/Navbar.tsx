@@ -6,10 +6,12 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const navItems = [
   { name: "Home", href: "#home" },
+  { name: "Experience", href: "#experience" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Publications", href: "#publications" },
   { name: "Achievements", href: "#achievements" },
+  { name: "Certifications", href: "#certifications" },
   { name: "Contact", href: "#contact" }
 ];
 
@@ -49,7 +51,7 @@ export function Navbar() {
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-6">
             {navItems.map((item) => (
               <a
                 key={item.name}
@@ -72,7 +74,7 @@ export function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
+            className="lg:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
             aria-label="Toggle navigation"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -88,7 +90,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="fixed top-[60px] left-0 w-full h-[calc(100vh-60px)] bg-white/95 backdrop-blur-xl z-40 md:hidden flex flex-col items-center justify-center gap-8 border-t border-slate-200/50"
+            className="fixed top-[60px] left-0 w-full h-[calc(100vh-60px)] bg-white/95 backdrop-blur-xl z-40 lg:hidden flex flex-col items-center justify-center gap-6 border-t border-slate-200/50 overflow-y-auto py-8"
           >
             {navItems.map((item) => (
               <motion.a

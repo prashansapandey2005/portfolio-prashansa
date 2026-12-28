@@ -3,30 +3,49 @@
 import { motion } from "framer-motion";
 import { Award, Users, Star, ArrowUpRight } from "lucide-react";
 
-const achievements = [
+interface Achievement {
+  icon: React.ReactNode;
+  badge: string;
+  title: string;
+  subtitle: string;
+  metric: string;
+  description: string;
+  color: string;
+  borderColor: string;
+  shadowColor: string;
+  textColor: string;
+  certificateUrl?: string;
+  certificateLabel?: string;
+}
+
+const achievements: Achievement[] = [
   {
     icon: <Award className="w-8 h-8 text-yellow-500" />,
     badge: "Scholarship",
     title: "AWS AI/ML Scholar",
     subtitle: "2024 Winter Cohort • Udacity & AWS",
-    metric: "Top 0.5% Selected",
-    description: "Awarded the highly competitive AWS AI/ML Scholarship. Mastered deep learning workflows, AWS cloud model deployment, and generative AI architectures, culminating in certified advanced projects.",
+    metric: "Top 1,000 / 4,000+",
+    description: "Ranked among the top 1,000 global participants selected from 4,000+ applicants in the Winter Cohort. Mastered deep learning workflows, AWS cloud model deployment, and generative AI architectures.",
     color: "from-yellow-400/20 to-transparent",
     borderColor: "group-hover:border-yellow-400/50",
     shadowColor: "hover:shadow-[0_20px_40px_rgba(250,204,21,0.08)]",
-    textColor: "text-yellow-600"
+    textColor: "text-yellow-600",
+    certificateUrl: "http://www.udacity.com/certificate/e/266c5646-8b40-11ef-b8fb-5b9745b1b93f",
+    certificateLabel: "View AWS Certificate"
   },
   {
     icon: <Users className="w-8 h-8 text-neon-blue" />,
     badge: "Leadership",
     title: "GDG On Campus Lead",
-    subtitle: "IPS Group of Colleges, Gwalior",
+    subtitle: "IPS Gwalior • 2025 – Present",
     metric: "Google Campus Lead",
-    description: "Appointed by Google Developers to lead the GDG community on campus. Empowering 1000+ students by organizing technical hackathons, workshops, and fostering a collaborative developer ecosystem.",
+    description: "Appointed by Google Developers to lead the GDG community on campus. Leading technical workshops and peer learning on AI, cloud, and software development.",
     color: "from-neon-blue/20 to-transparent",
     borderColor: "group-hover:border-neon-blue/50",
     shadowColor: "hover:shadow-[0_20px_40px_rgba(59,130,246,0.08)]",
-    textColor: "text-neon-blue"
+    textColor: "text-neon-blue",
+    certificateUrl: "https://drive.google.com/file/d/1hUkoiCkkFjUFbpdXn8nRzK8IFhvoLJJV/view",
+    certificateLabel: "View GDG Certificate"
   },
   {
     icon: <Star className="w-8 h-8 text-pink-500" />,
@@ -59,7 +78,7 @@ export function Achievements() {
             <span className="w-12 h-1 bg-neon-blue mr-6 rounded-full"></span>
             Achievements & Leadership
           </h2>
-          <p className="text-slate-600 text-lg ml-18 mb-12 max-w-2xl">
+          <p className="text-slate-600 text-lg md:ml-18 mb-12 max-w-2xl">
             Demonstrating active technical leadership, community advocacy, and academic excellence.
           </p>
         </motion.div>
@@ -106,10 +125,22 @@ export function Achievements() {
               </div>
 
               {/* Recruiter Glow Metric Border */}
-              <div className="border-t border-slate-100 pt-4 mt-auto flex items-center justify-between text-xs font-bold text-slate-400 group-hover:text-slate-800 transition-colors">
-                <span>Verification / Details Available</span>
-                <ArrowUpRight className="w-4 h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-              </div>
+              {item.certificateUrl ? (
+                <a
+                  href={item.certificateUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border-t border-slate-100 pt-4 mt-auto flex items-center justify-between text-xs font-bold text-neon-blue hover:text-blue-700 transition-colors"
+                >
+                  <span>{item.certificateLabel || "View Certificate"}</span>
+                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </a>
+              ) : (
+                <div className="border-t border-slate-100 pt-4 mt-auto flex items-center justify-between text-xs font-bold text-slate-400 group-hover:text-slate-800 transition-colors">
+                  <span>Verification / Details Available</span>
+                  <ArrowUpRight className="w-4 h-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                </div>
+              )}
             </motion.div>
           ))}
         </div>

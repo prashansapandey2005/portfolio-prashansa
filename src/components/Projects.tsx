@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Lock, Shield, Smartphone, Brain, ScanLine, Calculator, Code2, Bot, Sparkles } from "lucide-react";
+import { Lock, Shield, Smartphone, Brain, ScanLine, Calculator, Code2, Bot, Sparkles, FileSearch, ExternalLink } from "lucide-react";
 
 const GithubIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -28,6 +28,66 @@ export function Projects() {
 
         {/* Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(280px,auto)]">
+
+          {/* Project 0: RAG System for Government Documents - Spans 3 columns */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.05 }}
+            className="rounded-2xl bg-indigo-100/50 backdrop-blur-xl border border-indigo-200/70 shadow-[0_8px_32px_rgba(37,99,235,0.05)] p-8 md:col-span-3 group relative overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_25px_50px_rgba(37,99,235,0.1)] hover:border-indigo-400/50"
+          >
+            <div className="absolute top-0 right-0 w-72 h-72 bg-neon-blue/10 blur-[90px] rounded-full -z-10 transition-transform duration-500 group-hover:scale-150"></div>
+
+            <div>
+              <div className="flex flex-wrap justify-between items-start gap-4 mb-6">
+                <div className="p-3 bg-white/80 rounded-xl border border-indigo-200/60 group-hover:border-neon-blue/40 transition-colors">
+                  <FileSearch className="w-8 h-8 text-neon-blue" />
+                </div>
+                <div className="flex flex-wrap gap-2 justify-end">
+                  <span className="px-3 py-1 text-xs font-semibold bg-neon-blue/10 text-neon-blue rounded-full border border-neon-blue/20">Qdrant</span>
+                  <span className="px-3 py-1 text-xs font-semibold bg-neon-purple/10 text-neon-purple rounded-full border border-neon-purple/20">Groq API</span>
+                  <span className="px-3 py-1 text-xs font-semibold bg-white/75 text-slate-600 rounded-full border border-slate-200/70">Hugging Face</span>
+                  <span className="px-3 py-1 text-xs font-semibold bg-white/75 text-slate-600 rounded-full border border-slate-200/70">Streamlit</span>
+                  <span className="px-3 py-1 text-xs font-semibold bg-white/75 text-slate-600 rounded-full border border-slate-200/70">OCR</span>
+                  <span className="px-3 py-1 text-xs font-semibold bg-white/75 text-slate-600 rounded-full border border-slate-200/70">Python</span>
+                </div>
+              </div>
+
+              <h3 className="text-2xl md:text-3xl font-bold mb-3 text-slate-900 group-hover:text-neon-blue transition-colors">
+                RAG System for Government Documents
+              </h3>
+              <ul className="text-slate-700 text-sm space-y-2 mb-6 list-disc list-inside max-w-4xl leading-relaxed">
+                <li>Built and deployed a RAG application for government documents, using semantic chunking and Qdrant vector retrieval to ground legal comparisons in source text.</li>
+                <li>Resolved text extraction failures on scanned documents by building dual-path ingestion with OCR fallback.</li>
+                <li>Tracked replaced policies and raised alerts by adding metadata parsing and a supersession graph.</li>
+              </ul>
+
+              <div className="flex flex-wrap gap-3 mb-4">
+                <a
+                  href="https://retrieval-augmented-generation-rag-system.streamlit.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-neon-blue text-white text-xs font-bold hover:bg-neon-blue/90 hover:shadow-[0_4px_12px_rgba(37,99,235,0.3)] transition-all w-fit"
+                >
+                  <ExternalLink className="w-3.5 h-3.5" /> Live Demo
+                </a>
+                <a
+                  href="https://github.com/prashansapandey2005/Retrieval-Augmented-Generation-RAG-System-For-Govt.docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/80 border border-indigo-200 text-xs font-bold text-blue-700 hover:bg-blue-50 hover:border-blue-300 transition-all w-fit"
+                >
+                  <GithubIcon className="w-3.5 h-3.5" /> View Repository ↗
+                </a>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-4 text-xs text-slate-500 mt-auto border-t border-indigo-200/50 pt-4">
+              <span className="flex items-center gap-1"><Sparkles className="w-3.5 h-3.5 text-neon-blue" /> Deployed RAG Application</span>
+              <span>June 2026</span>
+            </div>
+          </motion.div>
           
           {/* Project 1: MediBot AI - Spans 2 columns */}
           <motion.div 
